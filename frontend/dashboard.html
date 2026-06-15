@@ -1,0 +1,75 @@
+<!DOCTYPEhtml>
+<html>
+<head>
+    <title>ERP Dashboard</title>
+    <linkrel="stylesheet"href="assets/css/style.css">
+</head>
+<body>
+<divclass="container">
+    <divclass="sidebar">
+        <h2>ERP System</h2>
+        <ul>
+            <li>
+                <ahref="dashboard.html">
+                    Dashboard
+                </a>
+            </li>
+            <li>
+                <ahref="modules/users/user.html">
+                    Users
+                </a>
+            </li>
+            <li>
+                <ahref="modules/products/product.html">
+                    Products
+                </a>
+            </li>
+           <li>
+    <ahref="modules/suppliers/supplier.html">
+        Suppliers
+    </a>
+</li>
+<li>
+    <ahref="modules/inventory/inventory.html">
+        Inventory
+    </a>
+</li>
+        </ul>
+        <divclass="profile-section">
+    <divclass="profile-info">
+        <h4id="profileName">User</h4>
+        <pid="profileRole">Role</p>
+    </div>
+    <buttonclass="logout-btn"
+            onclick="logout()">
+        Logout
+    </button>
+</div>
+    </div>
+    <divclass="main-content">
+        <h1>ERP Dashboard</h1>
+        <divclass="cards">
+  
+    <divclass="card">
+        <h3>Total Users</h3>
+        <h1id="userCount">0</h1>
+    </div>
+    <divclass="card">
+        <h3>Total Products</h3>
+        <h1id="productCount">0</h1>
+    </div>
+    <divclass="card">
+        <h3>Total Suppliers</h3>
+        <h1id="supplierCount">0</h1>
+    </div>
+    <divclass="card">
+        <h3>Total Inventory</h3>
+        <h1id="inventoryCount">0</h1>
+    </div>
+</div>
+    </div>
+</div>
+<scriptsrc="assets/js/dashboard.js"></script>
+<scriptsrc="assets/js/profile.js"></script>
+</body>
+</html>
